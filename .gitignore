@@ -1,7 +1,8 @@
-.venv
-.vscode
-__pycache__
-plots/
+# directories
+.venv/
+.vscode/
+__pycache__/
 output/
-working_files/
+
+# files
 config.json
